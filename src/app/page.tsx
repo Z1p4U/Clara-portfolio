@@ -338,7 +338,7 @@ export default function Home() {
                   </a>
                 ))}
                 <a href="/cv.pdf" download>
-                  Download CV Here <span aria-hidden="true">↓</span>
+                  Download CV<span aria-hidden="true">↓</span>
                 </a>
               </div>
             </div>
